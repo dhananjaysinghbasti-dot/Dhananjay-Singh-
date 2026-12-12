@@ -1,0 +1,6 @@
+{
+  "name": "QR SCANNER PRO",
+  "description": "Secure QR code & barcode scanner, UPI payment & business QR generator, studio customization, and PostgreSQL-backed admin analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
